@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звёзды — Сердца галактик</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-planet"></div>
+            <div class="loader-text">Загрузка звёзд...</div>
+        </div>
+    </div>
+
+    <div class="bg-gradient"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌌</span>
+            <span>COSMOS</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="planets.html">Планеты</a></li>
+            <li><a href="stars.html" class="active">Звёзды</a></li>
+            <li><a href="galaxies.html">Галактики</a></li>
+            <li><a href="exploration.html">Исследования</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Звёзды Вселенной</h1>
+            <p>Огни ночного неба, рождающиеся в глубинах космических туманностей</p>
+        </div>
+
+        <!-- Pulsing star cluster visual -->
+        <div class="hero-stars">
+            <div class="hero-star" style="--s:40px;--c:#ffd700;--d:2s;--dl:0s"></div>
+            <div class="hero-star" style="--s:25px;--c:#ffffff;--d:2.5s;--dl:-0.4s"></div>
+            <div class="hero-star" style="--s:30px;--c:#ffaa44;--d:2.2s;--dl:-0.8s"></div>
+            <div class="hero-star" style="--s:20px;--c:#aaccff;--d:2.8s;--dl:-1.2s"></div>
+            <div class="hero-star" style="--s:35px;--c:#ff6644;--d:2.1s;--dl:-1.6s"></div>
+            <div class="hero-star" style="--s:15px;--c:#ffddaa;--d:3s;--dl:-0.2s"></div>
+            <div class="hero-star" style="--s:22px;--c:#88aaff;--d:2.4s;--dl:-0.6s"></div>
+            <div class="hero-star" style="--s:18px;--c:#ff88cc;--d:2.7s;--dl:-1s"></div>
+            <div class="hero-star" style="--s:28px;--c:#66ddff;--d:2.3s;--dl:-1.4s"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title fade-in">Типы звёзд</h2>
+        <p class="section-subtitle fade-in">Звёзды бывают самых разных размеров и температур</p>
+
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <div class="card-icon">🔴</div>
+                <h3>Красные карлики</h3>
+                <p>Самые распространённые звёзды во Вселенной. Маленькие и холодные, но невероятно долгоживущие — могут светить триллионы лет.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">☀️</div>
+                <h3>Жёлтые карлики</h3>
+                <p>Наше Солнце относится к этому типу. Средняя температура поверхности около 5500°C. Живут около 10 миллиардов лет.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔵</div>
+                <h3>Голубые гиганты</h3>
+                <p>Горячие и яркие — до 50 000°C. Massive и яркие, но живут недолго — всего несколько миллионов лет.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🟠</div>
+                <h3>Красные гиганты</h3>
+                <p>Звёзды на закате жизни. Расширяются до огромных размеров — Бетельгейзе больше орбиты Юпитера!</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">⚪</div>
+                <h3>Белые карлики</h3>
+                <p>Остатки умерших звёзд размером с Землю, но с массой Солнца. Одна чайная ложка весит около 5 тонн.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">💫</div>
+                <h3>Нейтронные звёзды</h3>
+                <p>Самые плотные объекты во Вселенной после чёрных дыр. Вращаются до 700 раз в секунду!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title scale-in">Звёзды в цифрах</h2>
+        <p class="section-subtitle scale-in">Невероятные масштабы</p>
+
+        <div class="stats">
+            <div class="stat-item fade-in">
+                <div class="stat-number">200</div>
+                <div class="stat-label">Миллиардов звёзд в Млечном Пути</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">5500</div>
+                <div class="stat-label">°C температура поверхности Солнца</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">8</div>
+                <div class="stat-label">Минут свет идёт от Солнца до Земли</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">10</div>
+                <div class="stat-label">Млрд лет жизни Солнца</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="featured">
+            <div class="featured-image fade-in-left">☀️</div>
+            <div class="featured-content fade-in-right">
+                <h2>Наше Солнце</h2>
+                <p>Солнце — ближайшая к нам звезда, жёлтый карлик диаметром 1,4 миллиона километров.</p>
+                <p>Каждую секунду оно преобразует 600 миллионов тонн водорода в гелий, выделяя невероятное количество энергии.</p>
+                <a href="galaxies.html" class="btn btn-primary">Перейти к галактикам 🌌</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="planets.html">Планеты</a></li>
+                <li><a href="stars.html">Звёзды</a></li>
+                <li><a href="galaxies.html">Галактики</a></li>
+                <li><a href="exploration.html">Исследования</a></li>
+            </ul>
+            <p class="copyright">© 2026 COSMOS. Все права защищены. 🚀</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

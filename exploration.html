@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космические исследования — Покорение Вселенной</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-planet"></div>
+            <div class="loader-text">Загрузка миссий...</div>
+        </div>
+    </div>
+
+    <div class="bg-gradient"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌌</span>
+            <span>COSMOS</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="planets.html">Планеты</a></li>
+            <li><a href="stars.html">Звёзды</a></li>
+            <li><a href="galaxies.html">Галактики</a></li>
+            <li><a href="exploration.html" class="active">Исследования</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Космические исследования</h1>
+            <p>От первого спутника до марсианских миссий — история покорения космоса</p>
+        </div>
+
+        <!-- Rocket animation -->
+        <div class="hero-rocket-container">
+            <div class="hero-rocket">🚀</div>
+            <div class="rocket-trail"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title fade-in">Ключевые миссии</h2>
+        <p class="section-subtitle fade-in">Величайшие достижения человечества в космосе</p>
+
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <div class="card-icon">🛰️</div>
+                <h3>Спутник-1 (1957)</h3>
+                <p>Первый искусственный спутник Земли. СССР открыл космическую эру, запустив небольшой шар с антеннами на орбиту.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">👨‍</div>
+                <h3>Юрий Гагарин (1961)</h3>
+                <p>Первый человек в космосе! Полёт «Востока-1» длился 108 минут и навсегда изменил историю человечества.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌙</div>
+                <h3>Аполлон-11 (1969)</h3>
+                <p>Первая высадка человека на Луну. Нил Армстронг сделал «маленький шаг для человека, но гигантский скачок для человечества».</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔭</div>
+                <h3>Хаббл (1990)</h3>
+                <p>Космический телескоп, работающий уже более 30 лет. Отправил миллионы изображений далёких галактик и туманностей.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🏠</div>
+                <h3>МКС (1998)</h3>
+                <p>Международная космическая станция — дом для астронавтов на орбите уже более 20 лет непрерывно.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔴</div>
+                <h3>Mars Rover (2012-н.в.)</h3>
+                <p>Роверы Curiosity и Perseverance исследуют Марс, ища следы древней жизни и подготавливая будущие миссии.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title scale-in">Исследования в цифрах</h2>
+        <p class="section-subtitle scale-in">Масштабы космических программ</p>
+
+        <div class="stats">
+            <div class="stat-item fade-in">
+                <div class="stat-number">570+</div>
+                <div class="stat-label">Людей побывали в космосе</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Людей ходили по Луне</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">5500</div>
+                <div class="stat-label">Запусков ракет ежегодно</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">9000+</div>
+                <div class="stat-label">Спутников на орбите</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="cta-box scale-in">
+            <h2 class="fade-in">Будущее исследований</h2>
+            <p class="fade-in">Artemis, Starship, Europa Clipper — впереди нас ждут ещё более амбициозные миссии к Луне, Марсу и далёким мирам.</p>
+            <div class="cta-buttons fade-in">
+                <a href="index.html" class="btn btn-primary">На главную 🏠</a>
+                <a href="planets.html" class="btn btn-secondary">К планетам 🪐</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="planets.html">Планеты</a></li>
+                <li><a href="stars.html">Звёзды</a></li>
+                <li><a href="galaxies.html">Галактики</a></li>
+                <li><a href="exploration.html">Исследования</a></li>
+            </ul>
+            <p class="copyright">© 2026 COSMOS. Все права защищены. 🚀</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

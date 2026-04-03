@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планеты — Путешествие по Солнечной системе</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-planet"></div>
+            <div class="loader-text">Загрузка планет...</div>
+        </div>
+    </div>
+
+    <div class="bg-gradient"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌌</span>
+            <span>COSMOS</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="planets.html" class="active">Планеты</a></li>
+            <li><a href="stars.html">Звёзды</a></li>
+            <li><a href="galaxies.html">Галактики</a></li>
+            <li><a href="exploration.html">Исследования</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Планеты Солнечной системы</h1>
+            <p>Восемь удивительных миров, вращающихся вокруг нашего Солнца</p>
+        </div>
+
+        <!-- Planet visual: orbiting dots around a central sun -->
+        <div class="hero-stars">
+            <div class="hero-star" style="--s:14px;--c:#b0b0b0;--d:2s;--dl:0s"></div>
+            <div class="hero-star" style="--s:18px;--c:#e8c56d;--d:2.5s;--dl:-0.5s"></div>
+            <div class="hero-star" style="--s:22px;--c:#4a90d9;--d:2.2s;--dl:-1s"></div>
+            <div class="hero-star" style="--s:16px;--c:#e04e3a;--d:2.8s;--dl:-1.5s"></div>
+            <div class="hero-star" style="--s:30px;--c:#d4a574;--d:2s;--dl:-2s"></div>
+            <div class="hero-star" style="--s:26px;--c:#e8d5a3;--d:3s;--dl:-0.3s"></div>
+            <div class="hero-star" style="--s:20px;--c:#7de8e8;--d:2.4s;--dl:-1.2s"></div>
+            <div class="hero-star" style="--s:18px;--c:#4a6ee0;--d:2.6s;--dl:-1.8s"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title fade-in">Внутренние планеты</h2>
+        <p class="section-subtitle fade-in">Планеты земной группы, расположенные ближе к Солнцу</p>
+
+        <div class="planets-grid">
+            <div class="card fade-in">
+                <div class="card-icon">☀️</div>
+                <h3>Меркурий</h3>
+                <p>Самая близкая к Солнцу планета. Экстремальные перепады температур: от +430°C днём до -180°C ночью. Год на Меркурии длится всего 88 земных дней.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌅</div>
+                <h3>Венера</h3>
+                <p>Самая горячая планета — +465°C. Плотная атмосфера из CO₂ создаёт парниковый эффект. Вращается в обратную сторону.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌍</div>
+                <h3>Земля</h3>
+                <p>Наш дом — единственная известная планета с жизнью. 71% поверхности покрыто водой. Имеет один спутник — Луну.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔴</div>
+                <h3>Марс</h3>
+                <p>Красная планета с самой высокой горой — Олимп (22 км). Имеет два спутника: Фобос и Деймос. Цель будущих миссий.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title fade-in">Внешние планеты</h2>
+        <p class="section-subtitle fade-in">Газовые гиганты и ледяные миры</p>
+
+        <div class="planets-grid">
+            <div class="card fade-in">
+                <div class="card-icon">🟠</div>
+                <h3>Юпитер</h3>
+                <p>Крупнейшая планета — в 11 раз больше Земли. Большое Красное Пятно — шторм, бушующий уже 400 лет. 95 спутников.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🪐</div>
+                <h3>Сатурн</h3>
+                <p>Владелец впечатляющих колец из льда и камня. Вторая по величине планета. 146 спутников, включая Титан.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔵</div>
+                <h3>Уран</h3>
+                <p>Ледяной гигант, вращающийся «на боку». Самая холодная планета — до -224°C. Тонкие кольца и 28 спутников.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌊</div>
+                <h3>Нептун</h3>
+                <p>Самая далёкая планета с ветрами до 2100 км/ч. Один оборот вокруг Солнца за 165 лет. 16 спутников.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title scale-in">Сравнение планет</h2>
+        <p class="section-subtitle scale-in">Интересные факты</p>
+
+        <div class="stats">
+            <div class="stat-item fade-in">
+                <div class="stat-number">11.2</div>
+                <div class="stat-label">Земель в диаметре Юпитера</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">9.5</div>
+                <div class="stat-label">А.Е. до Сатурна от Солнца</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">290</div>
+                <div class="stat-label">Колец у Сатурна</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number">200+</div>
+                <div class="stat-label">Экзопланет открыто</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="featured">
+            <div class="featured-image fade-in-left">🪐</div>
+            <div class="featured-content fade-in-right">
+                <h2>Кольца Сатурна</h2>
+                <p>Кольца Сатурна — одно из самых красивых зрелищ. Они состоят из миллиардов кусков льда и камня.</p>
+                <p>Толщина колец — всего около 10 метров, а диаметр — 282 000 километров.</p>
+                <a href="stars.html" class="btn btn-primary">Перейти к звёздам ⭐</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="planets.html">Планеты</a></li>
+                <li><a href="stars.html">Звёзды</a></li>
+                <li><a href="galaxies.html">Галактики</a></li>
+                <li><a href="exploration.html">Исследования</a></li>
+            </ul>
+            <p class="copyright">© 2026 COSMOS. Все права защищены. 🚀</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космос — Путешествие по Вселенной</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-planet"></div>
+            <div class="loader-text">Загрузка Вселенной...</div>
+        </div>
+    </div>
+
+    <div class="bg-gradient"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌌</span>
+            <span>COSMOS</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="planets.html">Планеты</a></li>
+            <li><a href="stars.html">Звёзды</a></li>
+            <li><a href="galaxies.html">Галактики</a></li>
+            <li><a href="exploration.html">Исследования</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Добро пожаловать в Космос</h1>
+            <p>Отправьтесь в незабываемое путешествие по бескрайней Вселенной, полной тайн и чудес</p>
+            <div class="hero-buttons">
+                <a href="planets.html" class="btn btn-primary">Начать путешествие 🚀</a>
+                <a href="#explore" class="btn btn-secondary">Исследовать ✨</a>
+            </div>
+        </div>
+
+        <div class="solar-system">
+            <div class="sun"></div>
+        </div>
+    </section>
+
+    <section class="section" id="explore">
+        <h2 class="section-title fade-in">Исследуйте Вселенную</h2>
+        <p class="section-subtitle fade-in">Узнайте больше о том, что скрывается за пределами нашей планеты</p>
+
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <div class="card-icon">🪐</div>
+                <h3>Планеты</h3>
+                <p>Откройте для себя удивительный мир планет нашей Солнечной системы и экзопланет за её пределами.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">⭐</div>
+                <h3>Звёзды</h3>
+                <p>Погрузитесь в мир звёзд — от крошечных красных карликов до гигантских сверхгигантов.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌌</div>
+                <h3>Галактики</h3>
+                <p>Исследуйте невероятные галактики — островки из миллиардов звёзд в океане космоса.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🔭</div>
+                <h3>Исследования</h3>
+                <p>Узнайте о величайших космических миссиях человечества и о том, как мы изучаем космос.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🌠</div>
+                <h3>Туманности</h3>
+                <p>Восхититесь красотой космических туманностей — мест рождения новых звёзд.</p>
+            </div>
+            <div class="card fade-in">
+                <div class="card-icon">🕳️</div>
+                <h3>Чёрные дыры</h3>
+                <p>Познайте тайну самых загадочных объектов Вселенной, где пространство и время искривляются.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title scale-in">Вселенная в цифрах</h2>
+        <p class="section-subtitle scale-in">Поразительные факты о космосе</p>
+        
+        <div class="stats">
+            <div class="stat-item fade-in">
+                <div class="stat-number" data-target="8">0</div>
+                <div class="stat-label">Планет в Солнечной системе</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number" data-target="200">0</div>
+                <div class="stat-label">Миллиардов звёзд в Млечном Пути</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number" data-target="2">0</div>
+                <div class="stat-label">Триллиона галактик во Вселенной</div>
+            </div>
+            <div class="stat-item fade-in">
+                <div class="stat-number" data-target="60">0</div>
+                <div class="stat-label">Лет космических исследований</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="featured">
+            <div class="featured-image fade-in-left">🌍</div>
+            <div class="featured-content fade-in-right">
+                <h2>Наша планета Земля</h2>
+                <p>Земля — наш космический дом, уникальная планета в бескрайней Вселенной. Единственное известное нам место, где существует жизнь.</p>
+                <p>С расстояния в 400 километров наша планета выглядит как прекрасный голубой шар, окутанный тонким слоем атмосферы.</p>
+                <a href="planets.html" class="btn btn-primary">Узнать о планетах 🌍</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="cta-box scale-in">
+            <h2 class="fade-in">Готовы к приключениям?</h2>
+            <p class="fade-in">Вселенная ждёт вас. Начните своё космическое путешествие прямо сейчас.</p>
+            <div class="cta-buttons fade-in">
+                <a href="planets.html" class="btn btn-primary">Планеты 🪐</a>
+                <a href="stars.html" class="btn btn-secondary">Звёзды ⭐</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="planets.html">Планеты</a></li>
+                <li><a href="stars.html">Звёзды</a></li>
+                <li><a href="galaxies.html">Галактики</a></li>
+                <li><a href="exploration.html">Исследования</a></li>
+            </ul>
+            <p class="copyright">© 2026 COSMOS. Все права защищены. 🚀</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
